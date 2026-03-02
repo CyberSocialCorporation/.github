@@ -1,6 +1,6 @@
 # CyberSocial Corporation
 
-**Decentralised socio-economic formation built on CyberSocium theory**
+**Decentralised socio-economic form built on CyberSocium theory**
 
 ---
 
